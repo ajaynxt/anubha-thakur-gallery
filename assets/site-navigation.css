@@ -66,3 +66,39 @@ img[src*="hero-approved.png"]{
 :is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="purple-occasion-03.webp"]{
   filter:brightness(1.03) contrast(1.09) saturate(1.02)!important;
 }
+
+
+/* Second-pass portfolio exposure review — selective, non-destructive, preserve studio lighting. */
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="royal-03-upright.svg"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="royal-04-upright.svg"]{
+  filter:brightness(1.22) contrast(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="royal-05-upright.svg"]{
+  filter:brightness(1.15) contrast(1.03)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="classic-01-upright.svg"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="classic-02-upright.svg"]{
+  filter:brightness(1.10) contrast(1.025)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="noir-01.webp"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="noir-02.webp"]{
+  filter:brightness(1.09) contrast(1.01)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="noir-03.webp"]{
+  filter:brightness(1.06)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="ivory-wedding-02.webp"]{
+  filter:brightness(1.08) contrast(1.025)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="rose-01.webp"]{
+  filter:brightness(1.04) contrast(1.035)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="peach-wedding-04.webp"]{
+  filter:brightness(1.05) contrast(1.035)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="royal-06-upright.svg"]{
+  filter:contrast(1.055)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.beauty-break-image img,.bridal-slide img,#lightbox-image,#large,main img,.album-thumbnails img)[src*="occasion-02.webp"]{
+  filter:brightness(1.055) contrast(1.01)!important;
+}
