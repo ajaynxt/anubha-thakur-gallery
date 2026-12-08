@@ -3,12 +3,18 @@
   <url>
     <loc>https://anubhathakur.in/</loc>
     <image:image><image:loc>https://anubhathakur.in/assets/hero-approved.png</image:loc></image:image>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://anubhathakur.in/gallery.html</loc>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-01.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec08/mehndi-festive-05.webp</image:loc></image:image>
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/gold-detail-02.webp</image:loc></image:image>
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-studio-02.webp</image:loc></image:image>
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/pastel-engagement-01.webp</image:loc></image:image>
@@ -60,12 +66,12 @@
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/royal-06-upright.svg</image:loc></image:image>
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/mint-jewels-01.webp</image:loc></image:image>
     <image:image><image:loc>https://anubhathakur.in/assets/portfolio/dec07/maroon-studio-01.webp</image:loc></image:image>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://anubhathakur.in/pricing.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://anubhathakur.in/services.html</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anubhathakur.in/pricing.html</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anubhathakur.in/services.html</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://anubhathakur.in/blog.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://anubhathakur.in/bridal-makeup-price-delhi-2027.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://anubhathakur.in/hd-vs-airbrush-bridal-makeup.html</loc><lastmod>2026-12-08</lastmod></url>
