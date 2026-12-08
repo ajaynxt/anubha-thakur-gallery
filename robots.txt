@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ajaynxt.github.io/anubha-thakur-gallery/sitemap.xml
