@@ -36,3 +36,33 @@ body>.at-site-header{position:sticky;top:0;z-index:50;display:block;width:100%;m
 .at-site-header .at-brand.at-brand-monogram{display:flex;align-items:center;justify-content:center;flex:0 0 70px;width:70px;min-width:70px;height:70px;line-height:0}
 .at-site-header .at-brand.at-brand-monogram img{display:block;width:70px;height:70px;max-width:100%;object-fit:contain}
 @media(max-width:720px){.at-site-header .at-brand.at-brand-monogram{flex-basis:62px;width:62px;min-width:62px;height:62px}.at-site-header .at-brand.at-brand-monogram img{width:62px;height:62px}}
+
+
+/* Selective photo exposure and tonal clarity refinement.
+   Original source files, resolution, faces, colours and aspect ratios remain unchanged. */
+img[src*="hero-approved.png"]{
+  filter:brightness(1.14) contrast(1.06) saturate(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.bridal-slide img,#lightbox-image,#large)[src*="royal-03-upright.svg"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.bridal-slide img,#lightbox-image,#large)[src*="royal-04-upright.svg"]{
+  filter:brightness(1.17) contrast(1.07) saturate(1.03)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.bridal-slide img,#lightbox-image,#large)[src*="maroon-natural-01.webp"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.bridal-slide img,#lightbox-image,#large)[src*="maroon-natural-02.webp"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,.intro-visual img,.artist-photo img,.bridal-slide img,#lightbox-image,#large)[src*="maroon-natural-03.webp"]{
+  filter:brightness(1.08) contrast(1.07) saturate(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img, #lightbox-image,#large)[src*="champagne-bridal-02.webp"]{
+  filter:brightness(1.07) contrast(1.11) saturate(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="maroon-studio-01.webp"]{
+  filter:brightness(1.07) contrast(1.07) saturate(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="saree-party-01.webp"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="saree-party-02.webp"],
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="saree-party-03.webp"]{
+  filter:brightness(1.04) contrast(1.11) saturate(1.02)!important;
+}
+:is(main#home #gallery img,main#home #bridal-edit img,main#home #find-your-look .look-choice-image img,.wall .tile img,#lightbox-image,#large)[src*="purple-occasion-03.webp"]{
+  filter:brightness(1.03) contrast(1.09) saturate(1.02)!important;
+}
