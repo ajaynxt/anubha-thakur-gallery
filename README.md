@@ -12,10 +12,12 @@ Complete multi-page website for Anubha Thakur Makeup Artist.
 ## Brand and assets
 - Header logo: AT monogram with face; clicking it returns to Home.
 - Signature lockup is retained for other brand placements.
-- Original photographs and artwork are stored in `assets/` without recompression.
+- All original assets from the source repository are included in `assets/` without recompression or resizing.
+- The full gallery includes 59 photo tiles; the home page also features the three-photo Mehndi group.
 
 ## Deployment
 GitHub Actions deploys the `main` branch to GitHub Pages:
 https://ajaynxt.github.io/anubha-thakur-gallery/
 
-The custom domain file is intentionally omitted. The existing `anubhathakur.in` domain remains associated with the original live website until a domain migration is explicitly requested.
+## Custom domain
+The `CNAME` file in this repository contains `anubhathakur.in`. The original source repository also still contains that domain file. Before switching live traffic, confirm which repository is assigned the custom domain under GitHub Pages settings. The original repository has not been modified as part of this transfer.
