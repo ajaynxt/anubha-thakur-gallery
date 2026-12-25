@@ -1,0 +1,24 @@
+/* Luxury palette: velvet wine, champagne pearl, antique gold. */
+:root{--paper:#fdf8f0;--paper-warm:#f7eedf;--line:#e4d3b4;--gold:#c9a35a;--gold-light:#ecd6a6;--muted:#6b5a58}
+body{background:#fdf8f0}
+.at-site-header{background:rgba(255,252,246,.98)!important;border-bottom-color:#dfc691!important}
+.at-topbar{background:linear-gradient(90deg,#2d0610,#5a0e20 50%,#2d0610)!important;color:#f0dcb0!important}
+html body main#home>section.hero>.hero-copy{background:radial-gradient(90% 80% at 30% 20%,#fffdf8,#f9efdf)!important}
+#home :is(.intro,.lux-pricing,.beauty-break,.look-finder,.artist,.client-reviews,.seo-faq,.studio-map-section),.at-ws-section{background:#fdf8f0!important}
+#home :is(.look-choice,.review-card){background:#fffcf6!important;border-color:#e4d3b4!important}
+/* Velvet: a soft light falling on deep wine */
+#home :is(.services,.bridal-carousel,.gallery,.process,.contact,.delhi-coverage),main>.hero:not([aria-labelledby]),.blog-hero,main .cta,.card.feature{background:radial-gradient(80% 90% at 50% 0%,#6d1228 0%,#4a0a19 46%,#30060f 100%)!important}
+#home :is(.service-card,.delhi-coverage article){background:#430917!important}
+#home :is(.bridal-slide,.gallery-item,.reel-cover-card){background:#3a0713!important}
+#home .reviews-disclaimer{color:#6b5a58!important}
+#home .review-card span{color:#6b5a58}
+#home .review-stars{color:#94690f!important}
+main .section:not(.lux) .eyebrow,main .card:not(.feature) .index,.at-other-services .eyebrow{color:#80581f}
+#home :is(.services,.gallery,.process,.contact,.delhi-coverage) .eyebrow,main .cta .eyebrow{color:#ecd6a6}
+#home .delhi-coverage .coverage-grid{background:rgba(236,214,166,.3)!important}
+#home .marquee{background:linear-gradient(90deg,#4a0a19,#751630 50%,#4a0a19)!important;color:#f3e2bb}
+.footer{background:linear-gradient(180deg,#2a0610,#170308)!important}
+main .post,.at-ws-card,.at-other-services{background:#fffcf6!important;border-color:#e0c995!important}
+.wall .tile{background:#f4e9d8}
+/* Gold leaf */
+#home .button-gold,.at-enquire,.at-ws-cta{background:linear-gradient(135deg,#7d1932,#4f0b1b)!important;border-color:#c9a35a!important;color:#fff6e2!important}
