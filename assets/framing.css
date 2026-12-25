@@ -1,0 +1,10 @@
+/* Photo framing: crop scanned white borders, bring low subjects up, show whole faces in thumbnails. */
+main#home :is(#gallery .portfolio-independent-row,#bridal-edit) .photo-frame-window>img[src$="/traditional-01.webp"]{scale:1.16!important}
+main#home :is(#gallery .portfolio-independent-row,#bridal-edit) .photo-frame-window>img[src$="/traditional-02.webp"]{scale:1.3!important}
+main#home :is(#gallery .portfolio-independent-row,#bridal-edit) .photo-frame-window>img[src$="mint-jewels-01.webp"]{scale:1.08!important}
+main#home #gallery .portfolio-independent-row .photo-frame-window>img:is([src$="royal-01-upright.svg"],[src$="royal-02-upright.svg"],[src$="classic-01-upright.svg"]){scale:1.4!important;transform-origin:50% 88%!important}
+main#home #gallery .portfolio-independent-row .photo-frame-window>img[src$="royal-03-upright.svg"]{scale:1.22!important;transform-origin:50% 80%!important}
+main .post img{aspect-ratio:1/1;object-position:50% 24%}
+main .post img[src$="mehndi-maroon-01.webp"]{object-position:50% 52%}
+main .post img[src$="gold-detail-02.webp"],main .post img[src$="saree-party-01.webp"]{object-position:50% 34%}
+main .post img[src$="red-studio-01.webp"]{object-position:50% 8%}
