@@ -146,3 +146,6 @@ html:root main#home #gallery>.wrap>p:last-of-type,html:root main#home #gallery p
 html:root main#home a[href="#gallery"]:not(.button){display:inline-flex;align-items:center;min-height:46px;padding:0 20px!important;border-radius:999px!important;font:600 15px/1 "Jost",sans-serif!important;letter-spacing:0!important;text-transform:none!important}
 html:root main#home .bridal-carousel :is(small,figcaption,.bridal-carousel-note,p){font-size:15px}
 @media(max-width:720px){html:root main#home .service-grid{grid-template-columns:1fr!important}html:root main#home .service-card{min-height:0;gap:0}html:root main#home .service-card a{margin-top:18px}}
+
+/* Festive calendar themes */
+#xmas[data-fest^=newyear] .xmas__glass{fill:#ffd98a}#xmas[data-fest^=newyear] .xmas__glass.c2{fill:#fff3d6}#xmas[data-fest^=sankranti] .xmas__wire{display:none}
