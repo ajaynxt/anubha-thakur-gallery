@@ -149,3 +149,10 @@ html:root main#home .bridal-carousel :is(small,figcaption,.bridal-carousel-note,
 
 /* Festive calendar themes */
 #xmas[data-fest^=newyear] .xmas__glass{fill:#ffd98a}#xmas[data-fest^=newyear] .xmas__glass.c2{fill:#fff3d6}#xmas[data-fest^=sankranti] .xmas__wire{display:none}
+
+/* Hero colour: deep ruby satin. The folds are a small drawn image, so the blurred photo and its brown patches are gone. */
+html:root main#home>.hero{background:#1c030c!important}
+html:root main#home>.hero::before{inset:0;background:url(/assets/satin-ruby.webp) 60% 50%/cover;filter:none}
+html:root main#home>.hero::after{background:linear-gradient(90deg,rgba(24,2,10,.82),rgba(24,2,10,.6) 42%,rgba(24,2,10,.06) 78%),linear-gradient(180deg,rgba(24,2,10,.5),transparent 26%)}
+html:root main#home>.hero .hero-portrait-frame{border-color:rgba(247,228,180,.7)!important;background:linear-gradient(135deg,rgba(247,228,180,.6),rgba(213,176,106,.16) 45%,rgba(247,228,180,.4))!important}
+@media(max-width:820px){html:root main#home>.hero::before{background-image:url(/assets/satin-ruby-m.webp)}html:root main#home>.hero::after{background:linear-gradient(180deg,rgba(24,2,10,.45),rgba(24,2,10,.2) 30%,rgba(24,2,10,.66) 66%,rgba(24,2,10,.76))}}
